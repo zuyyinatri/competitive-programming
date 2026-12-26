@@ -21,7 +21,7 @@ int main(){
         else if(sum == n - 2 + a[0] + a[n-1])
             cout << a[0] + a[n-1] - 1 << "\n";
         else
-            cout << sum - 1;
+            cout << sum - 1 << "\n";
     }
     return 0;
 }
